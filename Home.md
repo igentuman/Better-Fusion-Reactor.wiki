@@ -1,1 +1,1 @@
-Welcome to the BettefFusionReactor wiki!
+[OpenComputers Example Script](/igentuman/BettefFusionReactor/wiki/Simple-OpenComputers---ComputerCraft-script-for-reactor)
